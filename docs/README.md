@@ -1,6 +1,6 @@
 # Lumencast/.github — Documentation index
 
-> Last verified 2026-12-08. Status: **active, quiet**. 4 files. This repo
+> Last verified 2026-12-08. Status: **active, quiet**. 6 files. This repo
 > hosts the org-wide community health files and the org profile page.
 
 ## What lives here
