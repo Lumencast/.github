@@ -11,3 +11,8 @@ Future additions :
 - Issue / PR templates that apply org-wide
 
 GitHub's special-repo conventions documented at <https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file>.
+
+## Documentation
+
+- [`docs/README.md`](docs/README.md) — what lives in this repo, profile
+  README status, and what belongs here (last verified 2026-12-08).
